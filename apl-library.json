@@ -1,0 +1,20 @@
+{
+  "name": "tradingview_ta",
+  "package": "tradingview-ta",
+  "version": "1.0.0",
+  "title": "مكتبة tradingview_ta — مكتبة tradingview_ta للغة APL للغة APL",
+  "description": "مكتبة tradingview_ta للغة APL. كلمات عربية للغة APL تلف حزمة tradingview_ta.",
+  "entry": "tradingview_ta_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "tradingview-ta"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "tradingview_ta"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-tradingview_ta"
+}
