@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة tradingview_ta للغة APL
 
 مكتبة tradingview_ta للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `tradingview_ta`.
